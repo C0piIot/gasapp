@@ -8,7 +8,7 @@ https://gasapp.dropdatabase.es
 
 ## How it works
 
-- On startup the server fetches all Spanish gas station prices from the [MINETUR REST API](https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/) and repeats every hour.
+- On startup the server fetches all Spanish gas station prices from the [MINETUR REST API](https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/) and repeats every hour.
 - Prices are stored in a local SQLite database.
 - The `/stations/` endpoint returns the 200 nearest stations to a given coordinate, sorted by distance using the Haversine formula.
 - The frontend is a Leaflet map PWA with offline support via a service worker.
@@ -66,4 +66,4 @@ The build version is embedded in the binary at compile time and shown in the map
 ## Data source
 
 Prices are fetched from Spain's Ministry of Economic Affairs:
-[Precios Carburantes — MINETUR](https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/)
+[Precios Carburantes — MINETUR](https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/)

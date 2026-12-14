@@ -12,7 +12,7 @@ import (
 	"unicode"
 )
 
-const pricesURL = "https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/EstacionesTerrestres/"
+const pricesURL = "https://energia.serviciosmin.gob.es/ServiciosRestCarburantes/PreciosCarburantes/EstacionesTerrestres/"
 
 // UpdatePrices fetches the government XML feed and upserts all stations with prices.
 // curl is used instead of Go's HTTP client because the MINETUR server rejects
